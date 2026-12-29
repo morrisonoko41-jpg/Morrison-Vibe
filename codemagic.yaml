@@ -7,17 +7,15 @@ workflows:
       node: 24
       java: 21
     scripts:
-      - name: Unpack Android source
-        script: unzip -oq project-source.zip
       - name: Install dependencies
-        script: cd MorrisonVibe && npm install --no-audit --no-fund
+        script: npm install --no-audit --no-fund
       - name: Build web app
-        script: cd MorrisonVibe && npm run build
-      - name: Create Android project
-        script: cd MorrisonVibe && npx cap add android
+        script: npm run build
+      - name: Add Android platform
+        script: npx cap add android
       - name: Sync Capacitor
-        script: cd MorrisonVibe && npx cap sync android
+        script: npx cap sync android
       - name: Build debug APK
-        script: cd MorrisonVibe/android && chmod +x gradlew && ./gradlew assembleDebug
+        script: cd android && chmod +x gradlew && ./gradlew assembleDebug
     artifacts:
-      - MorrisonVibe/android/app/build/outputs/apk/debug/*.apk
+      - android/app/build/outputs/apk/debug/*.apk
