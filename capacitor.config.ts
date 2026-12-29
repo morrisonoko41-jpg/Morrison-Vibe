@@ -1,0 +1,1 @@
+import type {CapacitorConfig} from '@capacitor/cli'; const config:CapacitorConfig={appId:'com.morrison.vibe',appName:'Morrison Vibe',webDir:'dist',backgroundColor:'#09090d'}; export default config;
