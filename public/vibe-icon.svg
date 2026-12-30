@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5b00e8"/><stop offset=".48" stop-color="#ed00c8"/><stop offset="1" stop-color="#ff7a00"/></linearGradient>
+ <linearGradient id="ribbon" x1=".15" y1="0" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#ffe7ff"/><stop offset="1" stop-color="#d78aff"/></linearGradient>
+ <linearGradient id="swoosh" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ffb900"/><stop offset=".5" stop-color="#ff4ca7"/><stop offset="1" stop-color="#fff000"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#bg)"/>
+<path d="M0 390 Q110 320 220 410 T512 390 V512 H0Z" fill="#f000b9" opacity=".42"/>
+<path d="M64 388 Q150 480 310 425 T468 305" fill="none" stroke="url(#swoosh)" stroke-width="20" stroke-linecap="round"/>
+<path d="M80 176 Q100 143 130 163 L255 306 Q269 322 282 299 L378 145 Q395 118 424 137 Q447 152 432 180 L307 378 Q281 420 244 380 L84 206 Q69 191 80 176Z" fill="#fff" opacity=".16" filter="url(#glow)"/>
+<path d="M78 166 Q98 139 124 160 L252 302 Q268 320 282 297 L383 142 Q400 117 425 135 Q449 151 432 178 L308 376 Q281 419 244 379 L83 204 Q66 186 78 166Z" fill="url(#ribbon)"/>
+<path d="M81 166 Q99 141 125 161 L167 208 Q139 192 117 212 Q97 230 113 253 L83 205 Q66 186 81 166Z" fill="#f000cf"/>
+<path d="M384 143 Q402 117 426 136 Q449 153 432 179 L405 222 Q419 189 391 177 Q377 171 362 179Z" fill="#fff"/>
+<path d="M408 66 L420 101 L455 113 L420 125 L408 160 L396 125 L361 113 L396 101Z" fill="#fff9c8"/>
+<path d="M105 94 L114 119 L139 128 L114 137 L105 162 L96 137 L71 128 L96 119Z" fill="#ffdf35"/>
+<path d="M64 272 L126 307 Q143 317 126 327 L64 362 Q47 372 47 352 V282 Q47 263 64 272Z" fill="#fff" opacity=".92"/>
+<g fill="#fff" opacity=".9"><rect x="390" y="280" width="13" height="54" rx="6"/><rect x="414" y="260" width="13" height="94" rx="6"/><rect x="438" y="291" width="13" height="43" rx="6"/></g>
+</svg>
